@@ -1,10 +1,8 @@
-<p align="center"><strong>Yeoback · 여백</strong></p>
+<a href="assets/yeoback-promo-20261024.mp4"><img src="assets/yeoback-hero-20261203.png" width="100%" alt="Yeoback 여백. Keep the work. Lose the leftovers. Beside the headline, Yeoback's home screen as a dark lined notebook: 126.3 GB free of 494.3 GB, each written line standing for 50 GB, and Review candidates in red."></a>
 
-<h1 align="center">Make room.<br>Keep control.</h1>
+<p align="center"><b>A native Mac app for understanding your storage before deciding what to clear.</b></p>
 
-<p align="center">A native Mac app for understanding your storage before deciding what to clear.</p>
-
-<p align="center"><a href="#see-the-space-understand-the-candidates">Explore the experience</a> · <a href="#development-status">Development status</a></p>
+<p align="center"><a href="#see-the-space-understand-the-candidates">Explore the experience</a> · <a href="assets/yeoback-poster-20261203.png">Poster</a> · <a href="#development-status">Development status</a></p>
 
 <p align="center"><a href="assets/yeoback-promo-20261024.mp4"><img src="assets/yeoback-promo-20261024.gif" alt="Yeoback film as one open notebook: each page turn tapes in the real app, from the circled free space and the 50 GB-per-line legend to the storage owners, the light and dark settings and the clean-up sheet stamped Nothing moves until you say so." width="100%"></a></p>
 
