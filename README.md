@@ -2,7 +2,7 @@
 
 <p align="center"><b>A native Mac app for understanding your storage before deciding what to clear.<br>Free space is written like a notebook page, and nothing moves until you say so.</b></p>
 
-<p align="center"><a href="assets/yeoback-film-20261203.mp4">▶ Watch the 20-second film</a> · <a href="assets/yeoback-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/yeoback-poster-20261203.png">Poster</a> · <a href="#development-status">Development status</a></p>
+<p align="center"><a href="assets/yeoback-film-20261203.mp4">▶ Watch the 20-second film</a> · <a href="assets/yeoback-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/yeoback-poster-20261203.png">Poster</a> · <a href="#availability">Availability</a></p>
 
 <p align="center"><a href="assets/yeoback-film-20261203.mp4"><img src="assets/yeoback-teaser-20261203.gif" width="100%" alt="Six seconds of the film: the Storage page, 321.8 of 381.8 GB has a known owner, with the owners ringed, then the Clean up 8 items sheet with its confirmation line ringed."></a></p>
 
@@ -30,11 +30,11 @@ Free space is written like a page: one line is 50 GB and blank space is free. Co
 
 ## My work on Yeoback
 
-Yeoback is my independent native Mac product. My work spans the product direction, the notebook interface, the implementation and the checks around file-review decisions: a scan result has to become an explanation a person can act on.
+Yeoback is my independent native Mac product. My work spans the product direction, the notebook interface, building it and the checks around file-review decisions: a scan result has to become an explanation a person can act on.
 
-## Development status
+## Availability
 
-Yeoback is in development; a public download is not available yet. Its implementation and personal file records remain private.
+Yeoback is in development; a public download is not available yet.
 
 <details>
 <summary>About the film and the pictures</summary>
