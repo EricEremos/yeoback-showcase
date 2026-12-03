@@ -1,0 +1,42 @@
+{
+ "edition": "20261203 showcase",
+ "source_pictures": "",
+ "files": {
+  "yeoback-feature-1-20261203.png": {
+   "bytes": 280355,
+   "sha256": "493b0431810e11130fe94a4575d6dd5af42d544a2f344b60382ef064782a2fe5"
+  },
+  "yeoback-feature-2-20261203.png": {
+   "bytes": 314406,
+   "sha256": "ec3637f7b72e36f4f18d7ec5238a444d6a73f9945c95faf3437ad13141fbf822"
+  },
+  "yeoback-feature-3-20261203.png": {
+   "bytes": 421023,
+   "sha256": "97efbbb156ceb4f791a697497889a4ffd5474c3163438209874d70cbacfa94ff"
+  },
+  "yeoback-film-20261203-9x16.mp4": {
+   "bytes": 13186714,
+   "sha256": "541c2021fd59a7ed1d2e1d59c813c06bdd1c38d1944025f4bd5c1255c7cbfb6e"
+  },
+  "yeoback-film-20261203.mp4": {
+   "bytes": 12699615,
+   "sha256": "0504f7e40b0956cb0f6bb584d25e2b0a4c921003680cb72414c713b6240e8d23"
+  },
+  "yeoback-hero-20261203.png": {
+   "bytes": 202216,
+   "sha256": "b1a7adad6ef0051a1590e6efbdb0ffd8a7c9d9ecec4a69d27f894559dec710f3"
+  },
+  "yeoback-poster-20261203.png": {
+   "bytes": 290466,
+   "sha256": "5bd85934d18490162d5a515596b8601c274775b75f1cc3f0366473e93f521009"
+  },
+  "yeoback-showcase-20261203-manifest.json": {
+   "bytes": 1207,
+   "sha256": "38dc77cefe5da0c3513cdab8161e0f8b180f0ef3d7ece45341896941496e04ff"
+  },
+  "yeoback-teaser-20261203.gif": {
+   "bytes": 2824328,
+   "sha256": "5329cf98a4aa80ab40d2e32371330e1d7ff9bac36fbb81c497548850849cee3a"
+  }
+ }
+}
